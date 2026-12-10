@@ -30,6 +30,7 @@ NrVolumeChanger* NrVolumeChanger::getInstance()
     return new NrVolumeChangerWinImpl();
 #elif defined(__linux__) || defined(__linux)
     return new NrVolumeChangerLinuxImpl();
-#endif
+#else
     return nullptr;
+#endif
 }
